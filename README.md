@@ -48,5 +48,17 @@ I study cybersecurity at St. John's University, and I can explain it without sou
 ## Tools
 
 <div align="center">
-  <img src="images/claude-code.svg" width="7.42%" alt="Claude Code" /><img src="https://skillicons.dev/icons?i=py,js,mysql,bash,powershell,html,css,git,linux,kali,aws,terraform&theme=dark&perline=12" width="88%" alt="Python, JavaScript, MySQL, Bash, PowerShell, HTML, CSS, Git, Linux, Kali Linux, AWS, Terraform" />
+  <a href="https://claude.com/product/claude-code"><img src="images/claude-code.svg" width="42" alt="Claude Code" /></a>
+  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="42" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" alt="JavaScript" /></a>
+  <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="42" alt="MySQL" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="42" alt="Bash" /></a>
+  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="42" alt="PowerShell" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="42" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="42" alt="CSS" /></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" alt="Git" /></a>
+  <a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="42" alt="Linux" /></a>
+  <a href="https://www.kali.org"><img src="https://skillicons.dev/icons?i=kali&theme=dark" width="42" alt="Kali Linux" /></a>
+  <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="42" alt="AWS" /></a>
+  <a href="https://developer.hashicorp.com/terraform"><img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="42" alt="Terraform" /></a>
 </div>
