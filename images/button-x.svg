@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 28" width="52" height="28" role="img" aria-label="X">
+<style>.lit{opacity:0;animation:light 7s 5s step-end infinite}@keyframes light{0%{opacity:1}14.2857%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){.lit{animation:none}}</style>
+<rect width="52" height="28" rx="3" fill="#2b2b29"/><rect class="lit" width="52" height="28" rx="3" fill="#ef7e45"/>
+<g color="#fff"><svg x="10" y="7" width="14" height="14" viewBox="0 0 24 24"><path fill='currentColor' d='M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z'/></svg>
+<text x="31" y="17.6" textLength="9" lengthAdjust="spacing" font-family="Verdana,'DejaVu Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="currentColor">X</text></g>
+</svg>

@@ -1,13 +1,13 @@
 <div align="center">
   <img src="images/banner.svg" width="100%" alt="Hey wassup, I'm Leon. Testing how AI agents can be broken. Training people to work with AI. Open to a Summer 2027 internship." />
   <br/><br/>
-  <a href="https://leonmaxim.com"><img src="https://img.shields.io/badge/leonmaxim.com-2b2b29?style=for-the-badge" alt="My website, leonmaxim.com" /></a>
-  <a href="mailto:maximleon01@gmail.com"><img src="https://img.shields.io/badge/Email-ef7e45?style=for-the-badge&logo=gmail&logoColor=141413" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/leon-maxim"><img src="https://img.shields.io/badge/LinkedIn-2b2b29?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@Leonmaximm"><img src="https://img.shields.io/badge/YouTube-2b2b29?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.instagram.com/leon.maximm"><img src="https://img.shields.io/badge/Instagram-2b2b29?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://x.com/LeonMaximm"><img src="https://img.shields.io/badge/X-2b2b29?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
-  <a href="https://www.tiktok.com/@leon.maximm"><img src="https://img.shields.io/badge/TikTok-2b2b29?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://leonmaxim.com"><img src="images/button-website.svg" height="28" alt="My website, leonmaxim.com" /></a>
+  <a href="mailto:maximleon01@gmail.com"><img src="images/button-email.svg" height="28" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/leon-maxim"><img src="images/button-linkedin.svg" height="28" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@Leonmaximm"><img src="images/button-youtube.svg" height="28" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/leon.maximm"><img src="images/button-instagram.svg" height="28" alt="Instagram" /></a>
+  <a href="https://x.com/LeonMaximm"><img src="images/button-x.svg" height="28" alt="X (Twitter)" /></a>
+  <a href="https://www.tiktok.com/@leon.maximm"><img src="images/button-tiktok.svg" height="28" alt="TikTok" /></a>
 </div>
 
 ## About

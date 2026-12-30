@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 28" width="84" height="28" role="img" aria-label="EMAIL">
+<style>.lit{opacity:0;animation:light 7s 1s step-end infinite}@keyframes light{0%{opacity:1}14.2857%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){.lit{animation:none}}</style>
+<rect width="84" height="28" rx="3" fill="#2b2b29"/><rect class="lit" width="84" height="28" rx="3" fill="#ef7e45"/>
+<g color="#fff"><svg x="10" y="7" width="14" height="14" viewBox="0 0 24 24"><g fill='none' stroke='currentColor' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'><rect x='1.5' y='4' width='21' height='16' rx='3'/><path d='m2.5 6.5 9.5 7 9.5-7'/></g></svg>
+<text x="31" y="17.6" textLength="41" lengthAdjust="spacing" font-family="Verdana,'DejaVu Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="currentColor">EMAIL</text></g>
+</svg>
